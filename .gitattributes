@@ -1,3 +1,4 @@
-# Dil oranı sitenin kendi kodunu göstersin; Blender betikleri ve sınamalar sayılmaz
+# Dil oranı sitenin kendi kodunu gösterir; Blender betikleri ve sınamalar sayılmaz
+src/** linguist-generated=false linguist-detectable
 arac/** linguist-detectable=false
 test/** linguist-detectable=false
