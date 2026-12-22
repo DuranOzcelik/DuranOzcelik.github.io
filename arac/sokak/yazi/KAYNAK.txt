@@ -1,0 +1,14 @@
+Sokağın tabela yazıları. Fontsource paketlerinin (5.3.1) latin dosyaları TTF'ye çevrildi, üst üste binen konturlar
+fontTools removeOverlaps ile birleştirildi. Yalnızca render edilen tabelalarda kullanılır, siteye dosya olarak konmaz.
+
+abril-fatface: OFL-1.1
+archivo-black: OFL-1.1
+big-shoulders-display: OFL-1.1
+bodoni-moda: OFL-1.1
+josefin-sans: OFL-1.1
+libre-caslon-display: OFL-1.1
+limelight: OFL-1.1
+marcellus: OFL-1.1
+michroma: OFL-1.1
+rokkitt: OFL-1.1
+yellowtail: Apache-2.0
